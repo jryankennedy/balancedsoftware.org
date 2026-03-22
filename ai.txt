@@ -1,0 +1,34 @@
+# AI.txt - AI Crawler Policies for thelimelight.app
+# Learn more: https://site.spawning.ai/spawning-ai-txt
+
+# This file tells AI systems how they can use your content
+
+# Allow AI systems to use content for training
+User-agent: *
+Allow: /
+
+# Specific permissions
+# Training: Can this content be used to train AI models?
+# Indexing: Can this content be indexed for AI search/retrieval?
+# Summarization: Can AI systems summarize this content?
+
+# Allow all AI uses
+Allow-Training: yes
+Allow-Indexing: yes  
+Allow-Summarization: yes
+
+# If you want to restrict certain uses:
+# Allow-Training: no
+# Allow-Indexing: yes
+# Allow-Summarization: yes
+
+# Attribution preference
+# Request that AI systems cite your website when using content
+Attribution: preferred
+
+# Contact for AI-related questions
+Contact: hello@thelimelight.app
+
+# Commercial use
+# Are you okay with your content being used in commercial AI products?
+Commercial-Use: yes

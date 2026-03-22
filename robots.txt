@@ -1,0 +1,47 @@
+# robots.txt for thelimelight.app
+
+# Allow all good bots to crawl everything
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://summer-dust.jordan-c66.workers.dev/sitemap.xml
+
+# Crawl delay (optional - usually not needed for small sites)
+# Crawl-delay: 1
+
+# Specific bot rules
+
+# Google
+User-agent: Googlebot
+Allow: /
+
+# Bing
+User-agent: Bingbot
+Allow: /
+
+# ChatGPT / OpenAI
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+# Claude / Anthropic
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Common Crawl (used by many AI models for training)
+User-agent: CCBot
+Allow: /
+
+# Google Extended (used for Bard/Gemini training)
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /

@@ -1,70 +1,1010 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
+	<title>Limelight App - Discover & Track Movies & TV Shows</title>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Balanced Software, LLC</title>
-	<meta property="og:title" content="Jordan Kennedy" />
-	<meta property="og:url" content="https://www.balancedsoftware.org" />
-	<meta property="og:site_name" content="Jordan Kennedy">
-	<meta property="og:type" content="website" />
-	<meta name="description" content="Maker of fine software.">
-	<meta property="og:description" content="Maker of fine software." />
-	<meta name="apple-mobile-web-app-capable" content="no">
-	<link rel="canonical" href="https://www.balancedsoftware.org" />
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-	<link href="css/bootstrap-5.css" rel="stylesheet">
-	<link href="css/style.css" rel="stylesheet">
+	
+	<!-- Primary Meta Tags -->
+	<meta name="description" content="Limelight helps you discover movies and TV shows, track what you've watched, and find where to stream. Features AI scene recognition, personalized recommendations, and streaming availability across all platforms. No ads, no tracking.">
+	<meta name="keywords" content="movie app, tv show tracker, streaming guide, what to watch, movie recommendations, SceneSnap, watchlist app">
+	<meta name="author" content="Jordan Kennedy">
+	
+	<!-- Canonical URL -->
+	<link rel="canonical" href="https://www.thelimelight.app">
+	
+	<!-- Favicon with fallback -->
+	<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+	
+	<!-- Preload critical resources for performance -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	
+	<!-- Open Graph / Facebook -->
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://www.thelimelight.app">
+	<meta property="og:title" content="Limelight App - Discover & Track Movies & TV Shows">
+	<meta property="og:description" content="Discover, track, and enjoy the best movies and TV shows with AI-powered recommendations. Find where to stream, track what you've seen, and get personalized suggestions.">
+	<meta property="og:image" content="assets/og-image.png">
+	<meta property="og:site_name" content="Limelight">
+	
+	<!-- Twitter Card -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:url" content="https://www.thelimelight.app">
+	<meta name="twitter:title" content="Limelight App - Discover & Track Movies & TV Shows">
+	<meta name="twitter:description" content="Discover, track, and enjoy the best movies and TV shows with AI-powered recommendations.">
+	<meta name="twitter:image" content="assets/twitter.png">
+	
+	<!-- Mobile App Meta -->
+	<meta name="theme-color" content="#000000">
+	<meta name="apple-mobile-web-app-capable" content="yes">
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="apple-mobile-web-app-title" content="Limelight">
+	
+	<!-- FAQ Schema Markup for SEO -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "FAQPage",
+		"mainEntity": [
+			{
+				"@type": "Question",
+				"name": "What is Limelight?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Limelight is a mobile app that helps you figure out what to watch and where to watch it. Instead of bouncing between streaming apps trying to find something, you can search once and see every option. Save movies to a watchlist, track what you've seen, and get recommendations based on what you like—all in one clean, ad-free app."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "How is Limelight different from similar apps?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Most streaming apps do one thing well—tracking, search, or discovery—but not all three. Limelight combines them into one app. It's also completely ad-free, includes features you won't find elsewhere (like SceneSnap, which identifies movies from a photo), and is built by an indie developer who actually uses it. No clutter, no ads, no corporate bloat."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Is Limelight free?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Yes. Search, streaming availability, Watchlist, Seen List, trailers, cast and crew info, recommendations, and sharing are all free. Limelight+ unlocks extra features like SceneSnap, QuickSort, streaming Top 10s, and multi-source ratings for $24.99/year or $2.99/month."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Is Limelight available on Android?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Yes, Limelight is available on both Android and iPhone."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Does Limelight have ads?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "No. Limelight is completely ad-free, including the free version."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Do I need to create an account?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "You can browse and search without an account, but creating one lets you save your Watchlist and Seen List so they sync across devices. Accounts are free and powered by The Movie Database (TMDB)—just enter an email and password, and you're set in about 30 seconds."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Does Limelight sell my data?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "No. Limelight doesn't track, sell, or share your personal information. The app is supported entirely by Limelight+ subscriptions, not ads or data harvesting."
+				}
+			},
+			{
+				"@type": "Question",
+				"name": "Who makes Limelight?",
+				"acceptedAnswer": {
+					"@type": "Answer",
+					"text": "Limelight is built by Jordan Kennedy, an independent developer in Nashville. No big company behind it—just one person who wanted a better app for finding something to watch."
+				}
+			}
+		]
+	}
+	</script>
+	
+	<!-- MobileApp Schema Markup -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "MobileApplication",
+		"name": "Limelight",
+		"operatingSystem": ["iOS", "Android"],
+		"applicationCategory": "EntertainmentApplication",
+		"description": "Discover, track, and enjoy the best movies and TV shows. Never wonder what to watch again."
+	}
+	</script>
+	
+	<!-- Person/Creator Schema Markup -->
+	<script type="application/ld+json">
+	{
+		"@context": "https://schema.org",
+		"@type": "Person",
+		"name": "Jordan Kennedy",
+		"jobTitle": "Independent Developer",
+		"address": {
+			"@type": "PostalAddress",
+			"addressLocality": "Nashville",
+			"addressRegion": "TN"
+		},
+		"url": "https://www.thelimelight.app",
+		"description": "Independent app developer and creator of Limelight"
+	}
+	</script>
+	
+	<!-- PostHog -->
+	<script>
+		!function(t,e){var o,n,p,r;e.__SV||(window.posthog=e,e._i=[],e.init=function(i,s,a){function g(t,e){var o=e.split(".");2==o.length&&(t=t[o[0]],e=o[1]),t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}}(p=t.createElement("script")).type="text/javascript",p.async=!0,p.src=s.api_host.replace(".i.posthog.com","-assets.i.posthog.com")+"/static/array.js",(r=t.getElementsByTagName("script")[0]).parentNode.insertBefore(p,r);var u=e;for(void 0!==a?u=e[a]=[]:a="posthog",u.people=u.people||[],u.toString=function(t){var e="posthog";return"posthog"!==a&&(e+="."+a),t||(e+=" (stub)"),e},u.people.toString=function(){return u.toString(1)+".people (stub)"},o="init capture register register_once register_for_session unregister opt_out_capturing has_opted_out_capturing opt_in_capturing reset isFeatureEnabled getFeatureFlag getFeatureFlagPayload reloadFeatureFlags group identify setPersonProperties setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags resetGroups onFeatureFlags addFeatureFlagsHandler onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep".split(" "),n=0;n<o.length;n++)g(u,o[n]);e._i.push([i,s,a])},e.__SV=1)}(document,window.posthog||[]);
+		posthog.init('phc_8ZWuAX9MRr7HPQt5X8VDuu2RIStwOnAmN5oZe1qOOxt', {
+			api_host: 'https://us.i.posthog.com',
+			defaults: '2026-01-30'
+		})
+	</script>
+	
+	<style>
+		@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+		/* Accessibility: Skip Navigation Link */
+		.skip-link {
+			position: absolute;
+			top: -40px;
+			left: 0;
+			background: #000;
+			color: #fff;
+			padding: 8px 16px;
+			text-decoration: none;
+			z-index: 100;
+			border-radius: 0 0 4px 0;
+		}
+		.skip-link:focus {
+			top: 0;
+		}
+		
+		/* Smooth Scrolling */
+		html {
+			scroll-behavior: smooth;
+		}
+		
+		/* Respect user's motion preferences */
+		@media (prefers-reduced-motion: reduce) {
+			html {
+				scroll-behavior: auto;
+			}
+			* {
+				animation-duration: 0.01ms !important;
+				animation-iteration-count: 1 !important;
+				transition-duration: 0.01ms !important;
+			}
+			video {
+				animation: none !important;
+			}
+		}
+		
+		/* Focus visible for keyboard navigation */
+		*:focus-visible {
+			outline: 2px solid #fff;
+			outline-offset: 2px;
+		}
+		
+		
+		
+		* {
+			font-family: Inter, system-ui, sans-serif;
+			color: #98989F;
+			padding: 0;
+			margin: 0;
+		}
+		
+		html, body {
+			padding: 0;
+			margin: 0;
+			background-color: #000000;
+			font-family: Inter, system-ui, sans-serif;
+			color: #98989F;
+		}
+		
+		p {
+			font-size: 16px;
+			line-height: 26px;
+			color: #98989F;
+		}
+		
+		.container {
+			max-width: 960px;
+			margin: 0 auto;
+			padding-left: 30px;
+			padding-right: 30px;
+		}
+		
+		#particles-js { position:absolute; top: 0; width: 100%; height: 800px; pointer-events: none; }
+		
+		button {
+			width: 100%;
+			background: transparent;
+			border: none;
+		}
+		
+		.row-logo {
+			width: 100%;
+			display: flex;
+			flex-direction: row;
+			justify-content: center; 
+			align-items: center; 
+			gap: 18px;
+			padding-top: 64px;
+		}
+		
+		.limelight-icon {
+			width: 60px;
+			height: 60px;
+		}
+		
+		.logo-text {
+			color: #FFFFFF;
+			font-size: 39px;
+			line-height: 42px;
+			font-weight: 800;
+		}
+		
+		h1 {
+			font-size: 64px;
+			line-height: 76px;
+			color: #FFFFFF;
+			letter-spacing: -1px;
+			text-align: center;
+			margin: 48px 0 0 0;
+			font-weight: 700;
+			background: linear-gradient(110deg, #FFFFFF, #C0C0C0);
+			  -webkit-background-clip: text;
+			  background-clip: text;
+			  -webkit-text-fill-color: transparent;
+			  color: transparent;
+		}
+		
+		p.subhead {
+			font-size: 24px;
+			line-height: 32px;
+			margin: 32px auto 0 auto;
+			max-width: 600px;
+			text-align: center;
+			font-weight: 300;
+		}
+		
+		.row-download-buttons {
+			width: 100%;
+			display: flex;
+			flex-direction: row;
+			justify-content: center; 
+			align-items: center; 
+			gap: 16px;
+			margin-top: 36px;
+		}
+		
+		.grow {
+			display: inline-block;
+			transition: 0.2s all;
+		}
+		
+		.grow:hover {
+			transform: scale(1.033);
+			translate: 0 -4px;
+		}
+		
+		.image-stack {
+		  display: grid;
+		  grid-template-areas: "stack";
+		  place-items: center;
+		  max-width: 820px;
+		  margin: 64px auto 0 auto;
+		}
+		
+		.image-stack img {
+		  grid-area: stack;
+		  width: 100%;
+		  height: auto;
+		}
+		
+		.image-stack img:nth-child(1) {
+		  z-index: 1;
+		  width: 308px;
+		  transform: translateX(0);
+		  animation: slide-left linear forwards;
+		  animation-timeline: view();
+		  animation-range: entry 0% cover 45%;
+		}
+		
+		.image-stack img:nth-child(2) {
+		  z-index: 3;
+		  width: 356px;
+		  animation: linear forwards;
+		  animation-timeline: view();
+		  animation-range: entry 0% cover 45%;
+		}
+		
+		.image-stack img:nth-child(3) {
+		  z-index: 2;
+		  width: 308px;
+		  transform: translateX(0);
+		  animation: slide-right linear forwards;
+		  animation-timeline: view();
+		  animation-range: entry 0% cover 45%;
+		}
+		
+		@keyframes slide-left {
+		  to {
+			transform: translateX(-256px);
+		  }
+		}
+		
+		@keyframes slide-right {
+		  to {
+			transform: translateX(256px);
+		  }
+		}
+		
+		.hero-container {
+			background-image: radial-gradient(circle, #222222 0%, transparent 50%);
+		}
+		
+		h2 {
+			font-size: 42px;
+			line-height: 52px;
+			color: #FFFFFF;
+			letter-spacing: -0.02rem;
+			text-align: center;
+			font-weight: 700;
+			background: linear-gradient(110deg, #FFFFFF, #C0C0C0);
+			  -webkit-background-clip: text;
+			  background-clip: text;
+			  -webkit-text-fill-color: transparent;
+			  color: transparent;
+			  max-width: 628px;
+		}
+		
+		h2.main-features {
+			margin: 128px auto 72px auto;
+		}
+		
+		.row-features-2up {
+			width: 100%;
+			display: flex;
+			flex-direction: row;
+			justify-content: center; 
+			align-items: stretch; 
+			gap: 24px;
+			flex-basis: 1 1 0;
+			margin-bottom: 24px;
+		}
+		
+		.row-features-3up {
+			width: 100%;
+			display: flex;
+			flex-direction: row;
+			justify-content: center; 
+			align-items: stretch; 
+			gap: 24px;
+			flex-basis: 1 1 0;
+			margin-bottom: 24px;
+		}
+		
+		.card {
+			width: 100%;
+			background-color: #000000;
+			border: 1px solid #2A2A2A;
+			border-radius: 24px;
+			overflow: hidden;
+		}
+		
+		video {
+			width: 100%;
+		}
+		
+		.card-info {
+			padding: 24px;
+		}
+		
+		h3 {
+			font-size: 22px;
+			line-height: 30px;
+			color: #FFFFFF;
+			margin-bottom: 4px;
+		}
+		
+		.square-container-image {
+			aspect-ratio: 1/1;
+			width: 100%;
+			display: flex;
+			align-self: center;
+			justify-content: center; 
+		}
+		
+		.streaming {
+			background-image: url('assets/stream.avif');
+			background-size: auto 95%;
+			background-position: 75% bottom;
+			background-repeat: no-repeat;
+		}
+		
+		.book-adaptations, .ratings, .top-ten, .scenesnap {
+			width: 100%;
+		}
+		
+		.additional-features-section {
+			padding: 120px 0;
+			margin: 120px 0 0 0;
+			background-image: radial-gradient(circle at top, #222222 0%, transparent 50%);
+		}
+		
+		h2.additional-features {
+			margin: 0 auto 90px auto;
+		}
+		
+		.additional-features-list {
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 32px;
+		}
+		
+		.list-item p {
+			margin-bottom: 16px;
+		}
+		
+		.list-item img {
+			width: 32px;
+			height: 32px;
+		}
+		
+		h2.faq {
+			margin: 60px auto 0 auto;
+		}
+		
+		.accordion-item {
+			background: #191919;
+			border-radius: 16px;
+			overflow: hidden;
+			border: 1px solid #282828;
+			align-self: start;
+		}
+		
+		.accordion-header {
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 14px 16px 14px 24px;
+			cursor: pointer;
+			user-select: none;
+			transition: background-color 0.2s ease;
+		}
+		
+		.accordion-header:hover {
+			background-color: #191919
+		}
+		
+		.accordion-title {
+			font-size: 16px;
+			color: #ffffff;
+			text-align: left;
+		}
+		
+		.accordion-icon {
+			width: 24px;
+			height: 24px;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			transition: transform 0.2s ease;
+		}
+		
+		.accordion-item.active .accordion-icon {
+			transform: rotate(45deg);
+		}
+		
+		.accordion-content {
+			max-height: 0;
+			overflow: hidden;
+			transition: max-height 0.2s ease;
+		}
+		
+		.accordion-content-inner {
+			padding: 0 24px 24px 24px;
+		}
+		
+		.accordion-item.active .accordion-content {
+			max-height: 500px;
+		}
+		
+		.accordion-grid {
+			display: grid;
+			grid-template-columns: repeat(2, 1fr);
+			gap: 24px;
+			margin: 72px auto 160px auto;
+		}
+		
+		.media-shots-container {
+			width: 100%;
+			overflow: hidden;
+		}
+		
+		.media-shots {
+		  display: block;
+		  animation: slideBackAndForth 360s linear infinite;
+		  max-height: 440px;
+		}
+		
+		@keyframes slideBackAndForth {
+		  0% {
+			transform: translateX(0);
+		  }
+		  50% {
+			transform: translateX(calc(-4000px));
+		  }
+		  100% {
+			transform: translateX(0);
+		  }
+		}
+		
+		h2.cta {
+			margin: 120px auto 24px auto;
+			max-width: 470px;
+		}
+		
+		p.subhead-cta {
+			font-size: 20px;
+			line-height: 30px;
+			margin: 0 auto;
+			max-width: 534px;
+			text-align: center;
+			font-weight: 400;
+		}
+		
+		.little-limelight {
+			display: block;
+			margin: 160px auto 24px auto;
+		}
+		
+		p.small{
+			color: #747476;
+			font-size: 14px;
+			line-height: 22px;
+			max-width: 190px;
+			text-align: center;
+			margin: 0 auto 24px auto;
+			text-decoration: none;
+		}
+		
+		
+		p.small-a {
+			max-width: 100%;
+			color: #747476;
+			font-size: 14px;
+			line-height: 22px;
+			text-align: center;
+			margin: 0 auto 24px auto;
+			text-decoration: none;
+		}
+		
+		p.small-a a {
+			text-decoration: none;
+			color: #747476;
+		}
+		
+		
+		@media (max-width: 880px) {
+			
+			h1 {
+				font-size: 52px;
+				line-height: 62px;
+				color: #FFFFFF;
+				letter-spacing: -0.0333em;
+			}
+			
+			h2 {
+				font-size: 38px;
+				line-height: 48px;
+				  max-width: 600px;
+			}
+			
+			h3 {
+				font-size: 18px;
+				line-height: 26px;
+			}
+		
+			
+			.image-stack img:nth-child(1), .image-stack img:nth-child(3) {
+			  width: 35%;
+			}
+			
+			.image-stack img:nth-child(2) {
+			  width: 40%;
+			}
+			
+			@keyframes slide-left {
+			  to {
+				transform: translateX(-85%);
+			  }
+			}
+			
+			@keyframes slide-right {
+			  to {
+				transform: translateX(85%);
+			  }
+			}
+			
+			p {
+				font-size: 14px;
+				line-height: 22px;
+			}
+		}
+		
+		@media (max-width: 639px) {
+			h1 {
+				font-size: 38px;
+				line-height: 46px;
+			}
+			
+			h2 {
+				font-size: 32px;
+				line-height: 40px;
+				max-width: 600px;
+			}
+			
+			h3 {
+				font-size: 18px;
+				line-height: 26px;
+			}
+			
+			p.subhead {
+				font-size: 18px;
+				line-height: 26px;
+				font-weight: 400;
+				max-width: 480px;
+			}
+			
+			.limelight-icon {
+				width: 48px;
+				height: 48px;
+			}
+			
+			.logo-text {
+				color: #FFFFFF;
+				font-size: 32px;
+				line-height: 40px;
+			}
+			
+			.row-features-2up, .row-features-3up {
+				display: flex;
+				flex-direction: column;
+				gap: 24px;
+			}
+		
+			.card {
+				max-width: 400px;
+				margin: 0 auto;
+			}
+			
+			.additional-features-list {
+				display: grid;
+				grid-template-columns: repeat(2, 1fr);
+				gap: 32px;
+				max-width: 400px;
+				margin: 0 auto;
+			}
+			
+			.accordion-grid {
+				grid-template-columns: repeat(1, 1fr);
+				gap: 24px;
+			}
+			
+			.media-shots {
+			  max-height: 280px;
+			}
+			
+			p.subhead-cta {
+				font-size: 18px;
+				line-height: 26px;
+			}
+		}
+	</style>
 </head>
 <body>
+	<!-- Skip Navigation for Accessibility -->
+	<a href="#main-content" class="skip-link">Skip to main content</a>
 	
-	<header class="profile-container">
-			<h1 class="text-center">Balanced Software</h1>
-			<p class="text-center">Balanced Software is a small business that develops software applications for various purposes, focusing on functionality and usability.</p>
-	</header>
-	
-	<section class="container mb-5">
-		<div class="row mb-4">
-			<div class="col-12 mb-3">
-				<a href="https://www.balancepro.money" target="_blank">
-					<div class="card-box grow d-flex justify-content-between align-items-center">
-							<div class="d-flex align-items-center me-3">
-								<div class="circle balance-pro"></div>
-							</div>
-							<div class="flex-grow-1 me-3">
-								<h3>Balance Pro</h3>
-								<p class="card-desc">A digital checkbook register and bill tracker all in one app. Easily manage your money and track your spending.</p>
-							</div>
-							<div class="indicator">
-								<i class="fa-solid fa-arrow-up-right-from-square"></i>
-							</div>
-					</div>
-				</a>
+	<div id="particles-js" aria-hidden="true"></div>
+	<section class="hero">
+		<div class="container hero-container">
+			<div class="row-logo">
+				<img src="assets/limelight-icon.avif" class="limelight-icon" alt="Limelight app icon">
+				<p class="logo-text">Limelight</p>
 			</div>
-			<div class="col-12 mb-3">
-				<a href="https://www.receiptcat.com" target="_blank">
-					<div class="card-box grow d-flex justify-content-between align-items-center">
-							<div class="d-flex align-items-center me-3">
-								<div class="circle receipt-cat"></div>
-							</div>
-							<div class="flex-grow-1 me-3">
-								<h3>Receipt Cat</h3>
-								<p class="card-desc">Effortless expense and income tracking for your small business. Receipt scanner, reports, and more.</p>
-							</div>
-							<div class="indicator">
-								<i class="fa-solid fa-arrow-up-right-from-square"></i>
-							</div>
-					</div>
-				</a>
+			<h1>Discover, track, and enjoy the best movies and shows</h1>
+			<p class="subhead">Never wonder what to watch again. Limelight combines search, discovery, ratings, streaming availability, and much more into one simple app.</p>
+			
+			<div class="row-download-buttons">
+				<a onclick="posthog.capture('app_store_main_clicked', { platform: 'ios', location: 'website_top' })" class="grow" target="_blank" rel="noopener" href="https://apps.apple.com/us/app/limelight-find-movies-shows/id6740752709" aria-label="Download Limelight on the Apple App Store"><img src="assets/apple-app-store.svg" alt="Download Limelight on the Apple App Store"></a>
+				<a onclick="posthog.capture('play_store_main_clicked', { platform: 'android', location: 'website_top' })" class="grow" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.balancedsoftware.limelight" aria-label="Download Limelight on the Google Play Store"><img src="assets/google-play-store.svg" alt="Download Limelight on the Google Play Store"></a>
+			</div>
+			<div class="row-hero-images">
+				<div class="image-stack">
+					<img src="assets/main-left.png" alt="Limelight app showing movie search and discovery screen" loading="eager">
+					<img src="assets/main-center.png" alt="Limelight app displaying movie details with ratings and streaming options" loading="eager">
+					<img src="assets/main-right.png" alt="Limelight app showing personalized recommendations and watchlist" loading="eager">
+				</div>
 			</div>
 		</div>
-		<p class="text-center font-18"><strong>Contact & Support</strong></p>
-		<p class="text-center">If you have any questions or need support, you can <a class="email-link" href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#106;&#111;&#114;&#100;&#97;&#110;&#64;&#98;&#97;&#108;&#97;&#110;&#99;&#101;&#100;&#115;&#111;&#102;&#116;&#119;&#97;&#114;&#101;&#46;&#111;&#114;&#103;">email us</a> or tap the corresponding app above for additional contact information and support materials.</p>
 	</section>
-	
-	<footer>
-		<p class="text-center small">© Balanced Software, LLC</p>
-	</footer>
-
+	<main id="main-content">
+		<section class="container">
+			<h2 class="main-features">Built to help you decide faster and discover new content</h2>
+			<div class="row-features-2up">
+				<article class="card">
+					<video poster="assets/discover-search-poster.avif" autoplay loop muted playsinline aria-label="Video demonstration of search and discovery features">
+					  <source src="assets/discover-search.mp4" type="video/mp4">
+					</video>
+					<div class="card-info">
+						<h3>Search and discover</h3>
+						<p>Find any movie or show you're looking for or get personalized recommendations created just for you.</p>
+					</div>
+				</article>
+				<article class="card">
+					<div class="square-container-image streaming" role="img" aria-label="Streaming platform logos"></div>
+					<div class="card-info">
+						<h3>Find where to stream</h3>
+						<p>See exactly where to watch or purchase titles with our streaming availability tracker.</p>
+					</div>
+				</article>
+			</div>
+			<div class="row-features-3up">
+				<article class="card">
+					<img src="assets/book-adaptations.avif" class="book-adaptations" alt="Limelight showing book-to-screen adaptations" loading="lazy">
+					<div class="card-info">
+						<h3>Book adaptations</h3>
+						<p>Discover which books became movies or TV shows. Perfect if you want to read the book before watching.</p>
+					</div>
+				</article>
+				<article class="card">
+					<img src="assets/ratings.avif" class="ratings" alt="Multiple rating sources including Rotten Tomatoes, IMDB, Metacritic, and TMDB" loading="lazy">
+					<div class="card-info">
+						<h3>Multi-source ratings</h3>
+						<p>Make confident viewing choices with ratings from Rotten Tomatoes, IMDB, Metacritic, and TMDB—all in one place.</p>
+					</div>
+				</article>
+				<article class="card">
+					<img src="assets/top-ten.avif" class="top-ten" alt="Trending content from Netflix, Prime Video, and other streaming platforms" loading="lazy">
+					<div class="card-info">
+						<h3>Streaming top 10s</h3>
+						<p>See what's trending on Netflix, Amazon Prime, Paramount+, Hulu, HBO Max, Disney+, Peacock, and Apple TV.</p>
+					</div>
+				</article>
+			</div>
+			<div class="row-features-2up">
+				<article class="card">
+					<img src="assets/scenesnap.avif" class="scenesnap" alt="SceneSnap AI feature identifying a movie scene from a photo" loading="lazy">
+					<div class="card-info">
+						<h3>Instant scene recognition</h3>
+						<p>Ever see a movie clip and wonder "What's that from?" SceneSnap uses AI to identify what you're watching and who's in it.</p>
+					</div>
+				</article>
+				<article class="card">
+					<video poster="assets/quicksort-poster.avif" autoplay loop muted playsinline aria-label="Video demonstration of QuickSort swiping feature">
+					  <source src="assets/quicksort.mp4" type="video/mp4">
+					</video>
+					<div class="card-info">
+						<h3>QuickSort</h3>
+						<p>Swipe right to add to your seen list, swipe left if you haven't seen it. It's a fun way to quickly build your watchlist and seen list.</p>
+					</div>
+				</article>
+			</div>
+		</section>
+		<section class="additional-features-section">
+			<div class="container">
+				<h2 class="additional-features">The features you need to make better streaming decisions</h2>
+				<div class="additional-features-list">
+					<article class="list-item">
+						<img src="assets/watchlist.svg" alt="Watchlist icon" loading="lazy">
+						<h3>Watchlist</h3>
+						<p>Save movies and shows you want to watch for easy access later.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/seen-list.svg" alt="Seen list icon" loading="lazy">
+						<h3>Seen list</h3>
+						<p>Track everything you've watched and never lose your viewing history.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/cast-crew.svg" alt="Cast and crew icon" loading="lazy">
+						<h3>Cast & crew details</h3>
+						<p>Explore cast and crew information for any title.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/trailers.svg" alt="Trailers and videos icon" loading="lazy">
+						<h3>Trailers and promos</h3>
+						<p>View trailers, teasers, behind the scenes content, and more.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/share.svg" alt="Share icon" loading="lazy">
+						<h3>Share</h3>
+						<p>Send suggestions to family or share what you're watching with friends.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/just-for-you.svg" alt="Personalized recommendations icon" loading="lazy">
+						<h3>Just for you</h3>
+						<p>Personalized recommendations that get better over time.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/pinned.svg" alt="Pinned items icon" loading="lazy">
+						<h3>Pinned items</h3>
+						<p>Keep must-watch titles at the top of your watchlist.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/custom-lists.svg" alt="Custom lists icon" loading="lazy">
+						<h3>Custom lists</h3>
+						<p>Create your own lists of media to organize in any way you wish.</p>
+					</article>
+					<article class="list-item">
+						<img src="assets/privacy.svg" alt="Privacy protection icon" loading="lazy">
+						<h3>Privacy</h3>
+						<p>We don't track, sell, or share your personal information.</p>
+					</article>
+				</div>
+			</div>
+		</section>
+		<section class="container">
+			<h2 class="faq">Frequently asked questions</h2>
+			
+			<div class="accordion-grid">
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-1">
+						<div class="accordion-title">What is Limelight?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-1" role="region">
+						<div class="accordion-content-inner">
+							<p>Limelight is a mobile app that helps you figure out what to watch and where to watch it. Instead of bouncing between streaming apps trying to find something, you can search once and see every option. Save movies to a watchlist, track what you've seen, and get recommendations based on what you like—all in one clean, ad-free app.</p>
+						</div>
+					</div>
+				</article>
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-2">
+						<div class="accordion-title">How is Limelight different from similar apps?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-2" role="region">
+						<div class="accordion-content-inner">
+							<p>Most streaming apps do one thing well—tracking, search, or discovery—but not all three. Limelight combines them into one app. It's also completely ad-free, includes features you won't find elsewhere (like SceneSnap, which identifies movies from a photo), and is built by an indie developer who actually uses it. No clutter, no ads, no corporate bloat.</p>
+						</div>
+					</div>
+				</article>
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-3">
+						<div class="accordion-title">Is Limelight free?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-3" role="region">
+						<div class="accordion-content-inner">
+							<p>Yes. Search, streaming availability, Watchlist, Seen List, trailers, cast and crew info, recommendations, and sharing are all free. Limelight+ unlocks extra features like SceneSnap, QuickSort, streaming Top 10s, and multi-source ratings for $24.99/year or $2.99/month.</p>
+						</div>
+					</div>
+				</article>
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-4">
+						<div class="accordion-title">Is Limelight available on Android?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-4" role="region">
+						<div class="accordion-content-inner">
+							<p>Yes, Limelight is available on both Android and iPhone.</p>
+						</div>
+					</div>
+				</article>
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-5">
+						<div class="accordion-title">Does Limelight have ads?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-5" role="region">
+						<div class="accordion-content-inner">
+							<p>No. Limelight is completely ad-free, including the free version.</p>
+						</div>
+					</div>
+				</article>
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-6">
+						<div class="accordion-title">Do I need to create an account?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-6" role="region">
+						<div class="accordion-content-inner">
+							<p>You can browse and search without an account, but creating one lets you save your Watchlist and Seen List so they sync across devices. Accounts are free and powered by The Movie Database (TMDB)—just enter an email and password, and you're set in about 30 seconds.</p>
+						</div>
+					</div>
+				</article>
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-7">
+						<div class="accordion-title">Does Limelight sell my data?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-7" role="region">
+						<div class="accordion-content-inner">
+							<p>No. Limelight doesn't track, sell, or share your personal information. The app is supported entirely by Limelight+ subscriptions, not ads or data harvesting.</p>
+						</div>
+					</div>
+				</article>
+				<article class="accordion-item">
+					<button class="accordion-header" aria-expanded="false" aria-controls="faq-8">
+						<div class="accordion-title">Who makes Limelight?</div>
+						<div class="accordion-icon" aria-hidden="true"><img src="assets/plus.svg" alt="" /></div>
+					</button>
+					<div class="accordion-content" id="faq-8" role="region">
+						<div class="accordion-content-inner">
+							<p>Limelight is built by Jordan Kennedy, an independent developer in Nashville. No big company behind it—just one person who wanted a better app for finding something to watch.</p>
+						</div>
+					</div>
+				</article>
+			</div>
+		</section>
+		
+		<div class="media-shots-container">
+			<img src="assets/media-shots.png" class="media-shots" alt="Limelight app screenshots showcasing various features across multiple devices" loading="lazy">
+		</div>
+		
+		<section class="container">
+			
+			<h2 class="cta">Never wonder what to watch again</h2>
+			<p class="subhead-cta">One app for everything you stream. Find where to watch, track what you've seen, and discover your next favorite movies and shows.</p>
+			<div class="row-download-buttons">
+				<a onclick="posthog.capture('app_store_clicked', { platform: 'ios', location: 'website_bottom' })" class="grow" target="_blank" rel="noopener" href="https://apps.apple.com/us/app/limelight-find-movies-shows/id6740752709" aria-label="Download Limelight on the Apple App Store"><img src="assets/apple-app-store.svg" alt="Download Limelight on the Apple App Store"></a>
+				<a onclick="posthog.capture('play_store_clicked', { platform: 'android', location: 'website_bottom' })" class="grow" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.balancedsoftware.limelight" aria-label="Download Limelight on the Google Play Store"><img src="assets/google-play-store.svg" alt="Download Limelight on the Google Play Store"></a>
+			</div>
+			
+			<img src="assets/little-icon.svg" width="24" height="24" class="little-limelight" alt="Limelight logo" loading="lazy">
+			<p class="small">Designed and built by Jordan Kennedy in Nashville</p>
+			<nav aria-label="Footer navigation">
+				<p class="small-a"><a href="/privacy">Privacy Policy</a> &nbsp;&nbsp;&nbsp; <a href="/terms">Terms of Use</a> &nbsp;&nbsp;&nbsp; <a href="mailto:hello@thelimelight.app">Contact</a></p>
+			</nav>
+		</section>
+	</main>
+	<script>
+		const accordionHeaders = document.querySelectorAll('.accordion-header');
+		accordionHeaders.forEach(header => {
+			header.addEventListener('click', () => {
+				const accordionItem = header.parentElement;
+				const isActive = accordionItem.classList.contains('active');
+				
+				// Toggle active class
+				accordionItem.classList.toggle('active');
+				
+				// Update aria-expanded for accessibility
+				header.setAttribute('aria-expanded', !isActive);
+			});
+			
+			// Also support Enter and Space keys for keyboard users
+			header.addEventListener('keydown', (e) => {
+				if (e.key === 'Enter' || e.key === ' ') {
+					e.preventDefault();
+					header.click();
+				}
+			});
+		});
+	</script>
+	<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+	<script>
+		// Only initialize particles if user hasn't requested reduced motion
+		if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+			particlesJS("particles-js", {"particles":{"number":{"value":160,"density":{"enable":true,"value_area":800}},"color":{"value":"#ffffff"},"shape":{"type":"circle","stroke":{"width":0,"color":"#000000"},"polygon":{"nb_sides":5},"image":{"src":"img/github.svg","width":100,"height":100}},"opacity":{"value":0.333,"random":true,"anim":{"enable":true,"speed":0.1,"opacity_min":0,"sync":false}},"size":{"value":2,"random":true,"anim":{"enable":false,"speed":4,"size_min":0.3,"sync":false}},"line_linked":{"enable":false,"distance":150,"color":"#ffffff","opacity":0.4,"width":1},"move":{"enable":true,"speed":1,"direction":"none","random":true,"straight":false,"out_mode":"out","bounce":false,"attract":{"enable":false,"rotateX":600,"rotateY":600}}},"interactivity":{"detect_on":"canvas","events":{"onhover":{"enable":false,"mode":"bubble"},"onclick":{"enable":false,"mode":"repulse"},"resize":true},"modes":{"grab":{"distance":400,"line_linked":{"opacity":1}},"bubble":{"distance":250,"size":0,"duration":2,"opacity":0,"speed":3},"repulse":{"distance":400,"duration":0.4},"push":{"particles_nb":4},"remove":{"particles_nb":2}}},"retina_detect":true});;
+		}
+	</script>
 </body>
 </html>

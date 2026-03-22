@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download Limelight</title>
+  <script>
+	(function() {
+	  var ua = navigator.userAgent.toLowerCase();
+	  var appStore = 'https://apps.apple.com/us/app/limelight-find-movies-shows/id6740752709';
+	  var playStore = 'https://play.google.com/store/apps/details?id=com.balancedsoftware.limelight';
+	  var fallback = 'https://www.thelimelight.app';
+	  
+	  if (/iphone|ipad|ipod/.test(ua)) {
+		window.location.href = appStore;
+	  } else if (/android/.test(ua)) {
+		window.location.href = playStore;
+	  } else {
+		window.location.href = fallback;
+	  }
+	})();
+  </script>
+</head>
+<body></body>
+</html>
